@@ -1,0 +1,231 @@
+body
+{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0159fd, #c800ff);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color:rgb(255, 255, 255);
+}
+nav
+{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 50px;
+    background:rgba(0,0,0,0.3);
+}
+nav ul
+{
+list-style:none;
+display:flex;
+}
+nav ul li
+{
+margin:10px;
+}
+nav ul li a
+{
+color:rgb(255, 255, 255);
+text-decoration:none;
+font-size:18px;
+}
+.home
+{
+height:90vh;
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.animate
+{
+
+opacity:0;
+
+animation:fade 1s forwards;
+
+}
+
+
+.delay
+{
+
+animation-delay:1s;
+
+}
+
+
+.delay2
+{
+
+animation-delay:2s;
+
+}
+
+
+.delay3
+{
+
+animation-delay:3s;
+
+}
+
+
+@keyframes fade
+{
+    to
+    {
+        opacity:1;
+    }
+}
+.about-page
+{
+
+background: linear-gradient(135deg,#ff512f,#dd2476);
+
+min-height:100vh;
+
+}
+
+
+.skills-page
+{
+
+background: linear-gradient(135deg,#11998e,#38ef7d);
+
+min-height:100vh;
+
+}
+.project-page
+{
+
+background: linear-gradient(135deg,#ff0000,#ff8800);
+
+min-height:100vh;
+
+}
+.contact-page
+{
+
+background: linear-gradient(135deg,#ff00ff,#ff1900);
+
+min-height:100vh;
+
+}
+.container
+{
+
+width: 60%;
+
+margin: 80px auto;
+
+padding: 40px;
+
+border-radius: 20px;
+
+box-shadow: 0 0 20px rgb(0, 0, 0);
+
+animation: fadeIn 1.5s;
+
+}
+
+
+@keyframes fadeIn
+{
+
+from
+{
+opacity:0;
+transform: translateY(30px);
+}
+
+to
+{
+opacity:1;
+transform: translateY(0);
+}
+
+}
+
+
+.container ul
+{
+
+font-size:22px;
+
+line-height:40px;
+
+}
+.profile
+{
+width:200px;
+height: 200px;
+border-radius:50%;
+margin-top:50px;
+border: 3px solid white;
+animation:zoom 2s infinite alternate;
+}
+
+
+@keyframes zoom
+{
+from {transform:scale(1);}
+to {transform:scale(1.1);}
+}
+/* Skill container already given */
+
+.back-btn
+{
+
+position: absolute;
+
+top: 20px;
+
+left: 20px;
+
+background: white;
+
+color: black;
+
+padding: 10px 20px;
+
+border-radius: 25px;
+
+text-decoration: none;
+
+font-weight: bold;
+
+transition: 0.3s;
+
+}
+
+
+.back-btn:hover
+{
+
+background: #2196f3;
+
+color: white;
+
+transform: scale(1.1);
+
+}
+.dark{
+    background:black;
+    color:white;
+}
+.darkbtn{
+    background:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+}
